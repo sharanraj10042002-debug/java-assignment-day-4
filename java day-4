@@ -1,0 +1,50 @@
+1. Write a program to print odd numbers between 21 to 40 using while loop and jumping statement
+2. Write a method which should join the given string and number:
+      For eg:   input : Hi, 5    Output: Hi5
+
+
+1.
+
+public class Main {
+    public static void main(String[] args) {
+        int i = 21;
+        while (i <= 40) {
+            if (i % 2 == 0) {
+                i++;
+                continue;
+            }
+            System.out.println(i);
+            i++;
+        }
+    }
+}
+
+Output:
+
+21
+23
+25
+27
+29
+31
+33
+35
+37
+39
+-----------------------------------------------------------------------------------------------------------------------
+
+2.
+public class Main {
+    public static void main(String[] args) {
+        System.out.println(joinStringAndNumber("Hi", 5));
+    }
+
+    public static String joinStringAndNumber(String str, int num) {
+        return str + num;
+    }
+}
+
+Output:
+
+Hi5
+----------------------------------------------------------------------------------------------------------------------------
